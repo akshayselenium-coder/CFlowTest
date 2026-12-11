@@ -9,3 +9,7 @@ test('Test2', async ({page1}) => {
     await expect(dropdown1).toHaveText('Bahamian')
 
 })
+test('flipkart test', async({page})=>{
+    await page.goto("https://www.flipkart.com/")
+   await expect(page).toHaveURL("https://www.flipkart.com/")
+})
