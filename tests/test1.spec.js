@@ -11,7 +11,7 @@ test('normal test',async({page})=>
 {
     await page.goto("https://www.google.com/")
     await page.locator("#ti6dpd").fill("Akshay kumar")
-    await page.getByText("akshay kumar").click()
+    await page.getByText("akshay kumar age").click()
     // this is for testing purpose
     //this is again for testing purpose
 })
