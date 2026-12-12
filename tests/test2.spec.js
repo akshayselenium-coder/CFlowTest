@@ -12,5 +12,5 @@ test('Test2', async ({page1}) => {
 test('flipkart test', async({page})=>{
     await page.goto("https://www.flipkart.com/")
    await expect(page).toHaveURL("https://www.flipkart.com/")
-   await page.goto("https://chatgpt.com/")
+   await page.goto("https://claude.ai/new")
 })
