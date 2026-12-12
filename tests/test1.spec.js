@@ -14,7 +14,7 @@ test('normal test',async({page})=>
     await page.getByText("akshay kumar age").click()
     // this is for testing purpose
     //this is again for testing purpose
-    //this is current
+    //this is current branch
     //this is feature branch
     // this is main branch=> remote
 })
